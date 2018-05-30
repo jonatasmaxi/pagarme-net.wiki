@@ -40,7 +40,7 @@ Console.WriteLine (transfer);
 
 |PARÂMETRO|TIPO|DESCRIÇÃO|EXEMPLO|
 |:----|:----|:----|:----|
-|**transfer_idd**|_int_|ID da transferência desejada.|`74964`|
+|**transfer_id**|_int_|ID da transferência desejada.|`74964`|
 
 #### Exemplo
 
